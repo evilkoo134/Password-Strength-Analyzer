@@ -23,13 +23,14 @@ def password_strength(password):
         score += 2
 
     if score <= 2:
-        return "Weak password."
+        return f"Weak password. Score: {score}/10"
     elif score <= 5:
-        return "Okay password."
+        return f"Okay password. Score: {score}/10"
     elif score <= 7:
-        return "Good password."
+        return f"Good password. Score: {score}/10"
     else:
-        return "Strong password."
+        return f"Strong password. Score: {score}/10"
+
 
 def password_check(password):
     if len(password) < 8:
