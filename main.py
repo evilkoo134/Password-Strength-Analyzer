@@ -18,4 +18,4 @@ while True:
         break
 
     result = password_check(password)
-    print(result)
+    print(result, "\n")
